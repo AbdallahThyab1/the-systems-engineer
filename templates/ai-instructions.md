@@ -34,7 +34,7 @@ Focus on building, understanding, validating and delivering a frontend applicati
 
 ## Format & compatibility
 
-Use `day-template.md` as a flexible guide, not a rigid form. Keep `docs/01-application-engineering/day-01.md` through `day-07.md`. Include valid YAML metadata with the full Day and Focus Area title, `sidebar_position` equal to day number plus one, and a meaningful description. Use one title only, H2/H3 sections, fenced code blocks, plain Markdown tables, short admonitions and real reference links. No placeholders in the finished lesson.
+Use `day-template.md` as a flexible guide, not a rigid form. Keep `docs/01-application-engineering/day-01.md` through `day-07.md`. Include valid YAML metadata with the full Day and Focus Area title, `sidebar_position` equal to day number plus two (Overview = 1, Day 00 orientation = 2), and a meaningful description. Use one title only, H2/H3 sections, fenced code blocks, plain Markdown tables, short admonitions and real reference links. No placeholders in the finished lesson.
 
 Preserve existing Docusaurus configuration, visual identity and RTL plugin. Do not generate custom React components, dependencies, CSS, scripts, or MDX imports just to decorate a lesson. Text diagrams are preferred until additional diagram support is configured. Keep literals with JSX-like syntax inside code fences or inline code. Do not link to nonexistent local pages or assets. Do not add a second file with the same doc ID.
 

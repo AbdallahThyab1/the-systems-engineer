@@ -90,7 +90,7 @@ Approved roadmap + current project context
 
 - اكتب UTF-8 بامتداد `.md` افتراضيًا؛ استخدم MDX فقط لحاجة مثبتة. القالب متوافق مع صيغة MDX المستخدمة في Docusaurus دون imports.
 - Front matter في أول الملف: `title` و`sidebar_label` و`sidebar_position` و`description`. استخدم قيمًا نصية مقتبسة، ولا تضف H1 مكررًا لأن العنوان يعرض من metadata.
-- احتفظ بالتسمية `docs/01-application-engineering/day-01.md` إلى `day-07.md`. الـ Overview ترتيبه 1؛ Day 01 ترتيبه 2؛ Day 07 ترتيبه 8. تحقق من عدم وجود `.mdx` و`.md` بالاسم نفسه.
+- احتفظ بالتسمية `docs/01-application-engineering/day-01.md` إلى `day-07.md`. الـ Overview ترتيبه 1؛ Day 00 (Orientation) ترتيبه 2؛ Day 01 ترتيبه 3؛ Day 07 ترتيبه 9. تحقق من عدم وجود `.mdx` و`.md` بالاسم نفسه.
 - استخدم H2 للأقسام وH3 للتفاصيل. لا تخطِّ مستويات العناوين بلا سبب. لا تضف جدول محتويات يدويًا مكررًا، لأن Docusaurus يوفره تلقائيًا.
 - اكتب التعبيرات البرمجية والرموز التي تتضمن الأقواس المعقوفة أو علامات HTML داخل inline code أو fenced code blocks، لأن MDX قد يفسرها كـ JSX أو JavaScript. تجنب HTML الخام غير الصالح لـ JSX.
 - استخدم fenced code blocks مع language tag مناسب مثل `tsx` و`typescript` و`bash` و`powershell` و`json` و`text`. يمكن وضع `title="src/file.ts"` عند الحاجة.

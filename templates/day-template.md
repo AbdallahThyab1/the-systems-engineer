@@ -1,7 +1,7 @@
 ---
 title: "Day 01 — AI-Augmented Development & Project Foundations"
 sidebar_label: "Day 01 — AI-Augmented Development & Project Foundations"
-sidebar_position: 2
+sidebar_position: 3
 description: "Engineering learning objectives, technical knowledge, practical implementation and validation."
 ---
 

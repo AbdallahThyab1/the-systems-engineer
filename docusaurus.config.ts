@@ -3,99 +3,54 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import remarkBilingual from './plugins/remark-bilingual';
 
-const organizationName = 'AbdallahThyab1';
-const projectName = 'the-systems-engineer';
-const repositoryUrl = `https://github.com/${organizationName}/${projectName}`;
-
 const config: Config = {
   title: 'THE SYSTEMS ENGINEER',
-  tagline: 'AI accelerates implementation. Engineering understanding drives decisions.',
+  tagline: 'AI-Augmented Engineering',
   favicon: 'img/se-mark.svg',
-
-  future: {
-    v4: true,
-  },
-
-  // GitHub Pages project site
-  url: `https://${organizationName.toLowerCase()}.github.io`,
-  baseUrl: `/${projectName}/`,
-  organizationName,
-  projectName,
-  trailingSlash: false,
-
+  url: 'https://abdallahthyab1.github.io',
+  baseUrl: '/the-systems-engineer/',
+  organizationName: 'AbdallahThyab1',
+  projectName: 'the-systems-engineer',
+  trailingSlash: true,
   onBrokenLinks: 'throw',
-
-  // English interface; Arabic content styling will be configured separately.
-  i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+  markdown: {
+    format: 'mdx',
+    hooks: {onBrokenMarkdownLinks: 'throw'},
   },
-
-  presets: [
-    [
-      'classic',
-      {
-        docs: {
-          sidebarPath: './sidebars.ts',
-          remarkPlugins: [remarkBilingual],
-          editUrl: `${repositoryUrl}/tree/main/`,
-        },
-        blog: false,
-        theme: {
-          customCss: './src/css/custom.css',
-        },
-      } satisfies Preset.Options,
-    ],
-  ],
-
-  themeConfig: {
-    colorMode: {
-      defaultMode: 'dark',
-      respectPrefersColorScheme: false,
-      disableSwitch: false,
+  i18n: {defaultLocale: 'en', locales: ['en']},
+  presets: [['classic', {
+    docs: {
+      sidebarPath: './sidebars.ts',
+      numberPrefixParser: false,
+      remarkPlugins: [remarkBilingual],
+      editUrl: 'https://github.com/AbdallahThyab1/the-systems-engineer/tree/main/',
     },
+    blog: false,
+    theme: {customCss: './src/css/custom.css'},
+  } satisfies Preset.Options]],
+  themeConfig: {
+    image: 'img/se-social-card.png',
+    colorMode: {defaultMode: 'dark', disableSwitch: true, respectPrefersColorScheme: false},
+    docs: {sidebar: {hideable: true, autoCollapseCategories: false}},
     navbar: {
       title: 'THE SYSTEMS ENGINEER',
-      logo: {alt: 'The Systems Engineer', src: 'img/se-mark.svg'},
+      logo: {alt: 'Systems Engineer mark', src: 'img/se-mark.svg'},
       items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Documentation',
-        },
-        {
-          href: repositoryUrl,
-          label: 'GitHub',
-          position: 'right',
-        },
+        {type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Documentation'},
+        {to: '/docs/master-roadmap/', label: 'Roadmap', position: 'left'},
+        {href: 'https://github.com/AbdallahThyab1/the-systems-engineer', label: 'GitHub ↗', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
       links: [
-        {
-          title: 'Engineering',
-          items: [
-            {label: 'Documentation', to: '/docs/intro'},
-            {label: 'Master Roadmap', to: '/docs/master-roadmap'},
-          ],
-        },
-        {
-          title: 'Resources',
-          items: [
-            {label: 'GitHub Repository', href: repositoryUrl},
-            {label: 'GitHub Profile', href: `https://github.com/${organizationName}`},
-          ],
-        },
+        {title: 'Knowledge base', items: [{label: 'Introduction', to: '/docs/intro/'}, {label: 'Master Roadmap', to: '/docs/master-roadmap/'}]},
+        {title: 'Current sprint', items: [{label: 'Application Engineering', to: '/docs/01-application-engineering/overview/'}]},
+        {title: 'Source', items: [{label: 'GitHub repository', href: 'https://github.com/AbdallahThyab1/the-systems-engineer'}]},
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Abdallah Thyab. THE SYSTEMS ENGINEER.`,
+      copyright: `© ${new Date().getFullYear()} Abdallah Thyab · THE SYSTEMS ENGINEER`,
     },
-    prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
-    },
+    prism: {theme: prismThemes.dracula, darkTheme: prismThemes.dracula, additionalLanguages: ['bash', 'powershell', 'yaml', 'diff']},
   } satisfies Preset.ThemeConfig,
 };
-
 export default config;

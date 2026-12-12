@@ -34,7 +34,7 @@ the-systems-engineer/
   docs/
     01-application-engineering/
       overview.md
-      day-01.md   (generated when the lesson is ready)
+      day-01.md   (replace the planned-content page when ready)
 ```
 
 شغّل `npm start` لمعاينة الدرس، ثم `npm run build` قبل النشر. إذا لم تضف محتوى إلى docs، فلن يغيّر تركيب templates تصميم الموقع أو القائمة الجانبية. هذه الملفات ليست إضافة برمجية ولا يتم تطبيق تعليماتها تلقائيًا على AI.
