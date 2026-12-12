@@ -1,0 +1,171 @@
+/* THE SYSTEMS ENGINEER — editorial technical design system */
+@import '@fontsource-variable/ibm-plex-sans';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
+@import '@fontsource-variable/jetbrains-mono';
+
+:root {
+  --se-bg: #f8fafc;
+  --se-surface: #ffffff;
+  --se-soft: #eef5f5;
+  --se-text: #17283a;
+  --se-muted: #526579;
+  --se-border: #d5e0e7;
+  --se-accent: #087569;
+  --se-accent-soft: #e0f4ef;
+  --se-on-accent: #ffffff;
+  --se-code: #eaf1f4;
+  --ifm-color-primary: #087569;
+  --ifm-color-primary-dark: #07695e;
+  --ifm-color-primary-darker: #066358;
+  --ifm-color-primary-darkest: #055148;
+  --ifm-color-primary-light: #0a8376;
+  --ifm-color-primary-lighter: #0b897b;
+  --ifm-color-primary-lightest: #0c9889;
+  --ifm-background-color: var(--se-bg);
+  --ifm-background-surface-color: var(--se-surface);
+  --ifm-font-color-base: var(--se-text);
+  --ifm-font-color-secondary: var(--se-muted);
+  --ifm-heading-color: var(--se-text);
+  --ifm-link-color: var(--se-accent);
+  --ifm-link-hover-color: var(--se-accent);
+  --ifm-font-family-base: 'IBM Plex Sans Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --ifm-font-family-monospace: 'JetBrains Mono Variable', 'IBM Plex Sans Arabic', ui-monospace, Consolas, monospace;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.65;
+  --ifm-heading-font-weight: 650;
+  --ifm-navbar-height: 4rem;
+  --ifm-navbar-background-color: var(--se-surface);
+  --ifm-navbar-link-color: var(--se-muted);
+  --ifm-navbar-shadow: 0 1px 0 var(--se-border);
+  --ifm-menu-color: var(--se-muted);
+  --ifm-menu-color-active: var(--se-accent);
+  --ifm-menu-color-background-active: var(--se-accent-soft);
+  --ifm-menu-color-background-hover: var(--se-soft);
+  --ifm-toc-border-color: var(--se-border);
+  --ifm-code-background: var(--se-code);
+  --ifm-code-font-size: 89%;
+  --ifm-table-border-color: var(--se-border);
+  --ifm-table-stripe-background: var(--se-soft);
+  --ifm-global-radius: .5rem;
+  --ifm-footer-background-color: var(--se-surface);
+  --ifm-footer-color: var(--se-muted);
+  --ifm-footer-link-color: var(--se-muted);
+  --ifm-footer-title-color: var(--se-text);
+  --ifm-footer-link-hover-color: var(--se-accent);
+  --doc-sidebar-width: 295px !important;
+  --docusaurus-highlighted-code-line-bg: #dbe9ed;
+}
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --se-bg: #101722;
+  --se-surface: #151f2c;
+  --se-soft: #1b2938;
+  --se-text: #e5edf5;
+  --se-muted: #aebed0;
+  --se-border: #344456;
+  --se-accent: #5eead4;
+  --se-accent-soft: #193c40;
+  --se-on-accent: #102a2b;
+  --se-code: #223143;
+  --ifm-color-primary: #5eead4;
+  --ifm-color-primary-dark: #40e5cb;
+  --ifm-color-primary-darker: #31e3c6;
+  --ifm-color-primary-darkest: #1ac9b0;
+  --ifm-color-primary-light: #7ceedd;
+  --ifm-color-primary-lighter: #8bf0e1;
+  --ifm-color-primary-lightest: #b8f6ed;
+  --ifm-font-color-base: var(--se-text);
+  --ifm-background-color: var(--se-bg);
+  --ifm-background-surface-color: var(--se-surface);
+  --ifm-code-background: var(--se-code);
+  --docusaurus-highlighted-code-line-bg: #344456;
+}
+body { background: var(--se-bg); color: var(--se-text); }
+.navbar__title { font-size: .9rem; font-weight: 700; letter-spacing: .055em; }
+.navbar__logo { height: 2rem; width: 2rem; margin-inline-end: .65rem; }
+.navbar__link { font-weight: 500; font-size: .92rem; }
+.theme-doc-sidebar-container { background: var(--se-surface); border-inline-end: 1px solid var(--se-border); }
+.menu { padding: 1.25rem .75rem; }
+.menu__link { border-radius: .5rem; padding: .55rem .65rem; font-size: .9rem; line-height: 1.45; }
+.menu__link--active:not(.menu__link--sublist) { font-weight: 600; }
+.table-of-contents { font-size: .85rem; }
+.table-of-contents__link { color: var(--se-muted); line-height: 1.5; }
+.table-of-contents__link--active { color: var(--se-accent); font-weight: 600; }
+.theme-doc-markdown { font-size: 1.0625rem; line-height: 1.8; overflow-wrap: anywhere; }
+.theme-doc-markdown h1 { font-size: clamp(2rem, 3.4vw, 2.85rem); letter-spacing: -.035em; line-height: 1.2; }
+.theme-doc-markdown h2 { font-size: clamp(1.5rem, 2.4vw, 1.85rem); margin-block: 2.8rem 1rem; padding-block-end: .5rem; border-block-end: 1px solid var(--se-border); line-height: 1.35; }
+.theme-doc-markdown h3 { font-size: 1.3rem; margin-block: 2rem .7rem; line-height: 1.4; }
+.theme-doc-markdown h4 { font-size: 1.12rem; }
+.theme-doc-markdown p { margin-block: 0 1.15rem; }
+.theme-doc-markdown a:not(.hash-link) { text-decoration: underline; text-underline-offset: .18em; }
+.theme-doc-markdown li { margin-block: .35rem; }
+.theme-doc-markdown :is(ul,ol) { padding-inline-start: 1.55rem; padding-inline-end: 0; }
+.theme-doc-markdown :is([dir='rtl'],[lang='ar']) { font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', system-ui, sans-serif; letter-spacing: normal; }
+.theme-doc-markdown [dir='rtl'] { text-align: start; }
+.theme-doc-markdown :is(p,li,td,th,blockquote)[lang='ar'] { line-height: 1.95; }
+.theme-doc-markdown :is(h1,h2,h3,h4,h5,h6)[dir='rtl'] { line-height: 1.55; }
+.theme-doc-markdown :is(pre,code,kbd,samp), .theme-doc-markdown [dir='ltr'].se-code { font-family: var(--ifm-font-family-monospace); direction: ltr; unicode-bidi: isolate; text-align: left; letter-spacing: normal; }
+.theme-doc-markdown pre { overflow-x: auto; white-space: pre; overflow-wrap: normal; line-height: 1.65; }
+.theme-doc-markdown pre code { white-space: inherit; }
+.theme-doc-markdown :not(pre) > code { border: 1px solid var(--se-border); border-radius: .3rem; padding: .08em .28em; }
+.theme-doc-markdown [class*='codeBlockContainer'] { direction: ltr; text-align: left; border: 1px solid var(--se-border); border-radius: .75rem; box-shadow: none; }
+.theme-doc-markdown table { display: block; max-width: 100%; overflow-x: auto; border-radius: .55rem; margin-block: 1.4rem; font-size: .95em; }
+.theme-doc-markdown :is(th,td) { padding: .7rem .9rem; text-align: start; vertical-align: top; }
+.theme-doc-markdown th { background: var(--se-soft); font-weight: 600; }
+.theme-doc-markdown blockquote { border-inline-start: 3px solid var(--se-accent); border-inline-end: 0; color: var(--se-muted); background: var(--se-soft); border-radius: .4rem; padding: .9rem 1.1rem; }
+.theme-doc-markdown blockquote > :last-child { margin-block-end: 0; }
+.theme-admonition { border-radius: .7rem; box-shadow: none; }
+.theme-doc-markdown img { max-width: 100%; height: auto; border-radius: .6rem; }
+.theme-doc-markdown hr { background: var(--se-border); margin-block: 2.3rem; }
+.pagination-nav__link { border-color: var(--se-border); background: var(--se-surface); border-radius: .7rem; }
+.footer { background: var(--se-surface); color: var(--se-muted); border-block-start: 1px solid var(--se-border); }
+.footer__title { color: var(--se-text); }
+.footer__link-item { color: var(--se-muted); }
+.footer__copyright { font-size: .85rem; color: var(--se-muted); }
+:focus-visible { outline: 2px solid var(--se-accent); outline-offset: 4px; }
+@media (max-width: 996px) { .navbar__title { font-size: .8rem; letter-spacing: .025em; } .theme-doc-markdown { font-size: 1rem; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+@media print {
+  :root, html[data-theme='dark'] { color-scheme: light; --se-text: #111827; --se-bg: #fff; --se-surface: #fff; --se-muted: #334155; --se-border: #cbd5e1; --se-soft: #f1f5f9; --se-accent: #075c54; --ifm-font-color-base: #111827; --ifm-heading-color: #111827; }
+  .navbar,.footer,.theme-doc-sidebar-container,.table-of-contents,.pagination-nav,.theme-doc-footer { display: none !important; }
+  .theme-doc-markdown { font-size: 11pt; }
+  .theme-doc-markdown pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .theme-doc-markdown h2,.theme-doc-markdown h3 { break-after: avoid; }
+}
+/* Reassert theme tokens which Infima can redefine in dark mode. */
+html[data-theme='dark'] {
+  --ifm-link-color: var(--se-accent);
+  --ifm-link-hover-color: var(--se-accent);
+  --ifm-heading-color: var(--se-text);
+  --ifm-navbar-background-color: var(--se-surface);
+  --ifm-navbar-link-color: var(--se-muted);
+  --ifm-menu-color: var(--se-muted);
+  --ifm-menu-color-active: var(--se-accent);
+  --ifm-menu-color-background-active: var(--se-accent-soft);
+  --ifm-menu-color-background-hover: var(--se-soft);
+  --ifm-table-border-color: var(--se-border);
+  --ifm-table-stripe-background: var(--se-soft);
+  --ifm-toc-border-color: var(--se-border);
+}
+
+/* V2 — quiet, reading-first refinements; all bilingual V1 rules retained. */
+:root { --ifm-navbar-height: 4rem; }
+.navbar {box-shadow:0 1px 0 var(--se-border);}
+.navbar__brand:hover .navbar__title {color:var(--se-accent);}
+.menu__link {transition:background-color .15s ease,color .15s ease;}
+.menu__link--active:not(.menu__link--sublist) {box-shadow:inset 3px 0 var(--se-accent);}
+.theme-doc-markdown {font-size:1.0625rem;line-height:1.82;}
+.theme-doc-markdown h2 {scroll-margin-top:5rem;}
+.theme-doc-markdown pre {font-size:.89em;}
+.theme-doc-markdown :is(p,li,td,th,blockquote)[lang='ar'] {line-height:2;}
+.theme-doc-markdown :is(p,li,td,th,blockquote)[dir='rtl'] {text-align:start;}
+.theme-doc-markdown .theme-admonition {border-width:1px;border-inline-start-width:4px;}
+.theme-doc-markdown :is(th,td) {border-color:var(--se-border);}
+.pagination-nav__link:hover {border-color:var(--se-accent);}
+::selection {background:var(--se-accent-soft);color:var(--se-text);}
+@media(max-width:996px){.theme-doc-markdown{font-size:1rem;}}
+@media(prefers-reduced-motion:reduce){.menu__link{transition:none;}}
+@media print {.theme-doc-markdown{font-size:11pt;}.menu__link--active{box-shadow:none;}}
